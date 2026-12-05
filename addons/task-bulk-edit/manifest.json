@@ -1,0 +1,24 @@
+{
+  "manifest_version": 2,
+  "name": "Thunderbird Task Bulk Edit",
+  "description": "Edit status, progress, priority and categories for selected Thunderbird tasks.",
+  "version": "1.0.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "thunderbird-task-bulk-edit@addons.thunderbird.net",
+      "strict_min_version": "153.0.2",
+      "strict_max_version": "153.1.*"
+    }
+  },
+  "experiment_apis": {
+    "TaskBulkEdit": {
+      "schema": "api/schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["TaskBulkEdit"]],
+        "script": "api/implementation.js",
+        "events": ["startup"]
+      }
+    }
+  }
+}

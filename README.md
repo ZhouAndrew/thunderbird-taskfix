@@ -1,6 +1,7 @@
 # Thunderbird TaskFix
 
 ## What’s in this repository
+- [Thunderbird Task Bulk Edit](addons/task-bulk-edit/README.md) — standalone add-on extracted from CalDAV Assistant 0.4.6.
 - [Standalone TaskFix XPI](addon/README.md) — Thunderbird Tasks add-on for batch task changes.
 - [User-local Thunderbird patch](apply.sh) — creates a separate Thunderbird copy and applies the [patch files](patches/).
 - [Packaging](packaging/) and [acceptance instructions](TESTING.md).

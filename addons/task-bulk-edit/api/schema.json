@@ -1,0 +1,6 @@
+[
+  {
+    "namespace": "TaskBulkEdit",
+    "description": "Installs the bulk-edit controls in the native Tasks interface."
+  }
+]
